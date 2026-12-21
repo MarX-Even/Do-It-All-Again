@@ -1,3 +1,20 @@
 {
-    "name": "Do-It-All-Again"
+    "name": "marx-even/do-it-all-again",
+    "description": "Every day is a new adventure!",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "MarxEven\\DoItAllAgain\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "MarX-Even",
+            "email": "nemonaeromi@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "flightphp/core": "^3.19"
+    }
 }
